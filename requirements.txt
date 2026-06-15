@@ -1,0 +1,3 @@
+fastapi
+ffmpeg-python
+openai-whisper
